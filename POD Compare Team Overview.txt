@@ -1,0 +1,80 @@
+========================================================================
+                 POD COMPARE / POD MONITORING CONSOLE
+                      Simple Team Overview Guide
+========================================================================
+
+1. WHAT IS THIS TOOL?
+------------------------------------------------------------------------
+POD Compare (Pod Monitoring Console) is a single-screen dashboard that 
+shows live, running pod counts for all services in an application across 
+three environments at once:
+  * SIT2
+  * Prod East
+  * Prod West
+
+In short: Instead of checking pods one service at a time, you pick one 
+application and get a complete side-by-side comparison in seconds.
+
+
+2. WHY DO WE NEED IT? (BEFORE VS. AFTER)
+------------------------------------------------------------------------
+BEFORE:
+  * We had to search for pods service-by-service, one by one.
+  * We had to manually compare numbers across SIT2, Prod East, and Prod West.
+  * This process was slow, repetitive, and easy to get wrong during busy 
+    release or validation windows.
+
+NOW (WITH POD COMPARE):
+  * Select one App Name and immediately see all services in scope.
+  * Compare all three environments side-by-side in one consolidated table.
+  * Download and share exact snapshots with the team in one click.
+
+
+3. HOW TO USE THE DASHBOARD (QUICK WALKTHROUGH)
+------------------------------------------------------------------------
+Step 1: Select Your Application
+  * Use the "App Name" dropdown at the top (e.g., JZPV_DIGITAL) to load 
+    all services belonging to that application.
+  * Check the top-right status badge ("Status: Success") to confirm data 
+    loaded properly.
+
+Step 2: Review the Top Summary Cards
+  At a glance, the top bar shows four key totals:
+  * SERVICES IN SCOPE   - Total number of services tracked for the app.
+  * TOTAL SIT2 PODS     - Total running pods in SIT2.
+  * TOTAL PROD EAST PODS - Total running pods in Prod East.
+  * TOTAL PROD WEST PODS - Total running pods in Prod West.
+
+Step 3: Check the Service-by-Service Table
+  * Scroll through the "Service Lists" table to compare exact running 
+    pod counts for each individual service across SIT2, Prod East, and 
+    Prod West.
+
+Step 4: Refresh or Export Reports
+  * Click "Refresh" to pull the latest live counts.
+  * Click "Download CSV" to open or analyze the data in Excel.
+  * Click "Download HTML" to save a clean, shareable report for emails, 
+    chat updates, or release records.
+
+
+4. IMPORTANT THINGS TO KEEP IN MIND
+------------------------------------------------------------------------
+  * Running Pods Only: The counts displayed ONLY include pods currently 
+    in the "Running" state.
+  * Load Time: Because it pulls live data across multiple services and 
+    environments, it may take a short moment to load (e.g., ~25-30 seconds).
+
+
+5. WHEN TO USE IT & KEY BENEFITS
+------------------------------------------------------------------------
+Best used for:
+  * Pre-deployment / pre-execution health checks (capturing a baseline).
+  * Post-deployment / post-execution validation (confirming pods are back 
+    up and balanced across East and West).
+
+Value to the Team:
+  * Saves time during releases and operational checks.
+  * Gives clear visibility into pod distribution across environments.
+  * Reduces human error and missed services.
+  * Makes team communication easier with one shared report.
+========================================================================
